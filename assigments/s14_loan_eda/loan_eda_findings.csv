@@ -1,0 +1,6 @@
+finding,evidence
+Overall default rate,Mean defaulted value = 0.119 (11.9%)
+Credit score relationship with default,Correlation between credit_score and defaulted = -0.237
+Loan amount relationship with default,Correlation between loan_amount_inr and defaulted = 0.024
+Employment group with highest default rate,Salaried: mean default rate = 0.127
+City tier with highest default rate,Tier 2: mean default rate = 0.134
