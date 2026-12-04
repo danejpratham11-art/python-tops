@@ -1,0 +1,401 @@
+reg_id,student_id,event,college,ticket_inr,paid,venue,day,budget_inr
+1,S001,Gaming,Greenfield University,500,No,Gaming Arena,2,22000
+2,S002,Music,Silver Oak Institute,500,No,Open Air Stage,3,28000
+3,S003,Quiz,Pioneer University,500,Yes,Seminar Hall,2,15000
+4,S004,Music,Sunrise College,100,Yes,Open Air Stage,3,28000
+5,S005,Music,Silver Oak Institute,400,No,Open Air Stage,3,28000
+6,S006,Coding,Pioneer University,300,Yes,Computer Lab 1,1,30000
+7,S007,Quiz,Horizon College,300,No,Seminar Hall,2,15000
+8,S008,Quiz,Silver Oak Institute,500,Yes,Seminar Hall,2,15000
+9,S009,Quiz,Sunrise College,250,Yes,Seminar Hall,2,15000
+10,S010,Music,Pioneer University,350,Yes,Open Air Stage,3,28000
+11,S011,Gaming,Pioneer University,150,Yes,Gaming Arena,2,22000
+12,S012,Quiz,Pioneer University,350,No,Seminar Hall,2,15000
+13,S013,Music,Horizon College,150,No,Open Air Stage,3,28000
+14,S014,Coding,Silver Oak Institute,350,No,Computer Lab 1,1,30000
+15,S015,Gaming,Horizon College,400,Yes,Gaming Arena,2,22000
+16,S016,Coding,Riverdale Institute,100,No,Computer Lab 1,1,30000
+17,S017,Gaming,Riverdale Institute,100,No,Gaming Arena,2,22000
+18,S018,Music,Silver Oak Institute,500,No,Open Air Stage,3,28000
+19,S019,Dance,Horizon College,50,Yes,Main Auditorium,1,25000
+20,S020,Gaming,Sunrise College,450,Yes,Gaming Arena,2,22000
+21,S021,Coding,Pioneer University,100,Yes,Computer Lab 1,1,30000
+22,S022,Music,Pioneer University,100,No,Open Air Stage,3,28000
+23,S023,Gaming,Silver Oak Institute,200,No,Gaming Arena,2,22000
+24,S024,Dance,Riverdale Institute,200,No,Main Auditorium,1,25000
+25,S025,Dance,Riverdale Institute,50,Yes,Main Auditorium,1,25000
+26,S026,Quiz,Pioneer University,450,Yes,Seminar Hall,2,15000
+27,S027,Quiz,Silver Oak Institute,250,No,Seminar Hall,2,15000
+28,S028,Coding,Horizon College,200,Yes,Computer Lab 1,1,30000
+29,S029,Gaming,Riverdale Institute,250,Yes,Gaming Arena,2,22000
+30,S030,Gaming,Horizon College,0,Yes,Gaming Arena,2,22000
+31,S031,Quiz,Riverdale Institute,200,Yes,Seminar Hall,2,15000
+32,S032,Gaming,Riverdale Institute,400,No,Gaming Arena,2,22000
+33,S033,Gaming,Greenfield University,450,Yes,Gaming Arena,2,22000
+34,S034,Dance,Riverdale Institute,50,Yes,Main Auditorium,1,25000
+35,S035,Quiz,Sunrise College,0,Yes,Seminar Hall,2,15000
+36,S036,Music,Silver Oak Institute,450,Yes,Open Air Stage,3,28000
+37,S037,Quiz,Silver Oak Institute,500,No,Seminar Hall,2,15000
+38,S038,Music,Horizon College,400,No,Open Air Stage,3,28000
+39,S039,Dance,Riverdale Institute,450,Yes,Main Auditorium,1,25000
+40,S040,Coding,Sunrise College,400,Yes,Computer Lab 1,1,30000
+41,S041,Gaming,Horizon College,400,Yes,Gaming Arena,2,22000
+42,S042,Dance,Greenfield University,250,Yes,Main Auditorium,1,25000
+43,S043,Gaming,Horizon College,350,Yes,Gaming Arena,2,22000
+44,S044,Coding,Horizon College,500,Yes,Computer Lab 1,1,30000
+45,S045,Coding,Riverdale Institute,0,No,Computer Lab 1,1,30000
+46,S046,Dance,Greenfield University,450,Yes,Main Auditorium,1,25000
+47,S047,Coding,Horizon College,150,No,Computer Lab 1,1,30000
+48,S048,Music,Sunrise College,0,No,Open Air Stage,3,28000
+49,S049,Coding,Sunrise College,350,Yes,Computer Lab 1,1,30000
+50,S050,Gaming,Silver Oak Institute,0,No,Gaming Arena,2,22000
+51,S051,Gaming,Greenfield University,100,No,Gaming Arena,2,22000
+52,S052,Gaming,Greenfield University,150,No,Gaming Arena,2,22000
+53,S053,Gaming,Silver Oak Institute,350,No,Gaming Arena,2,22000
+54,S054,Music,Horizon College,250,No,Open Air Stage,3,28000
+55,S055,Quiz,Greenfield University,450,No,Seminar Hall,2,15000
+56,S056,Dance,Sunrise College,300,Yes,Main Auditorium,1,25000
+57,S057,Gaming,Sunrise College,350,No,Gaming Arena,2,22000
+58,S058,Coding,Riverdale Institute,50,No,Computer Lab 1,1,30000
+59,S059,Gaming,Greenfield University,450,No,Gaming Arena,2,22000
+60,S060,Coding,Horizon College,500,Yes,Computer Lab 1,1,30000
+61,S061,Coding,Silver Oak Institute,350,No,Computer Lab 1,1,30000
+62,S062,Gaming,Silver Oak Institute,100,Yes,Gaming Arena,2,22000
+63,S063,Music,Horizon College,300,No,Open Air Stage,3,28000
+64,S064,Coding,Pioneer University,100,Yes,Computer Lab 1,1,30000
+65,S065,Coding,Riverdale Institute,300,Yes,Computer Lab 1,1,30000
+66,S066,Gaming,Silver Oak Institute,500,No,Gaming Arena,2,22000
+67,S067,Coding,Greenfield University,50,No,Computer Lab 1,1,30000
+68,S068,Coding,Riverdale Institute,450,Yes,Computer Lab 1,1,30000
+69,S069,Gaming,Greenfield University,250,No,Gaming Arena,2,22000
+70,S070,Gaming,Sunrise College,100,Yes,Gaming Arena,2,22000
+71,S071,Dance,Riverdale Institute,100,Yes,Main Auditorium,1,25000
+72,S072,Music,Silver Oak Institute,400,Yes,Open Air Stage,3,28000
+73,S073,Music,Riverdale Institute,300,Yes,Open Air Stage,3,28000
+74,S074,Coding,Riverdale Institute,200,Yes,Computer Lab 1,1,30000
+75,S075,Music,Riverdale Institute,450,No,Open Air Stage,3,28000
+76,S076,Coding,Pioneer University,300,Yes,Computer Lab 1,1,30000
+77,S077,Dance,Riverdale Institute,400,Yes,Main Auditorium,1,25000
+78,S078,Gaming,Greenfield University,0,No,Gaming Arena,2,22000
+79,S079,Gaming,Sunrise College,300,Yes,Gaming Arena,2,22000
+80,S080,Gaming,Horizon College,250,No,Gaming Arena,2,22000
+81,S081,Music,Riverdale Institute,450,No,Open Air Stage,3,28000
+82,S082,Dance,Silver Oak Institute,400,No,Main Auditorium,1,25000
+83,S083,Music,Riverdale Institute,0,Yes,Open Air Stage,3,28000
+84,S084,Music,Silver Oak Institute,150,Yes,Open Air Stage,3,28000
+85,S085,Dance,Greenfield University,400,Yes,Main Auditorium,1,25000
+86,S086,Dance,Silver Oak Institute,150,No,Main Auditorium,1,25000
+87,S087,Dance,Horizon College,450,Yes,Main Auditorium,1,25000
+88,S088,Dance,Sunrise College,100,No,Main Auditorium,1,25000
+89,S089,Gaming,Silver Oak Institute,400,Yes,Gaming Arena,2,22000
+90,S090,Quiz,Silver Oak Institute,50,No,Seminar Hall,2,15000
+91,S091,Quiz,Sunrise College,150,Yes,Seminar Hall,2,15000
+92,S092,Dance,Horizon College,250,Yes,Main Auditorium,1,25000
+93,S093,Quiz,Riverdale Institute,50,Yes,Seminar Hall,2,15000
+94,S094,Quiz,Silver Oak Institute,350,No,Seminar Hall,2,15000
+95,S095,Dance,Sunrise College,350,No,Main Auditorium,1,25000
+96,S096,Quiz,Greenfield University,0,Yes,Seminar Hall,2,15000
+97,S097,Music,Sunrise College,100,Yes,Open Air Stage,3,28000
+98,S098,Coding,Greenfield University,450,No,Computer Lab 1,1,30000
+99,S099,Coding,Horizon College,400,No,Computer Lab 1,1,30000
+100,S100,Dance,Riverdale Institute,200,No,Main Auditorium,1,25000
+101,S101,Gaming,Sunrise College,250,Yes,Gaming Arena,2,22000
+102,S102,Dance,Pioneer University,150,No,Main Auditorium,1,25000
+103,S103,Gaming,Silver Oak Institute,450,Yes,Gaming Arena,2,22000
+104,S104,Coding,Horizon College,50,No,Computer Lab 1,1,30000
+105,S105,Dance,Sunrise College,500,Yes,Main Auditorium,1,25000
+106,S106,Music,Silver Oak Institute,350,No,Open Air Stage,3,28000
+107,S107,Quiz,Sunrise College,500,No,Seminar Hall,2,15000
+108,S108,Gaming,Greenfield University,250,No,Gaming Arena,2,22000
+109,S109,Quiz,Sunrise College,200,No,Seminar Hall,2,15000
+110,S110,Quiz,Pioneer University,400,No,Seminar Hall,2,15000
+111,S111,Dance,Sunrise College,0,Yes,Main Auditorium,1,25000
+112,S112,Quiz,Sunrise College,200,No,Seminar Hall,2,15000
+113,S113,Music,Pioneer University,250,No,Open Air Stage,3,28000
+114,S114,Quiz,Horizon College,200,No,Seminar Hall,2,15000
+115,S115,Dance,Sunrise College,250,Yes,Main Auditorium,1,25000
+116,S116,Music,Pioneer University,250,No,Open Air Stage,3,28000
+117,S117,Coding,Silver Oak Institute,300,Yes,Computer Lab 1,1,30000
+118,S118,Quiz,Greenfield University,150,No,Seminar Hall,2,15000
+119,S119,Dance,Greenfield University,500,No,Main Auditorium,1,25000
+120,S120,Coding,Sunrise College,350,Yes,Computer Lab 1,1,30000
+121,S121,Coding,Horizon College,300,No,Computer Lab 1,1,30000
+122,S122,Gaming,Horizon College,400,Yes,Gaming Arena,2,22000
+123,S123,Music,Silver Oak Institute,300,Yes,Open Air Stage,3,28000
+124,S124,Quiz,Sunrise College,100,No,Seminar Hall,2,15000
+125,S125,Dance,Greenfield University,100,Yes,Main Auditorium,1,25000
+126,S126,Gaming,Horizon College,350,No,Gaming Arena,2,22000
+127,S127,Music,Sunrise College,200,No,Open Air Stage,3,28000
+128,S128,Gaming,Horizon College,150,Yes,Gaming Arena,2,22000
+129,S129,Music,Pioneer University,350,Yes,Open Air Stage,3,28000
+130,S130,Music,Horizon College,250,Yes,Open Air Stage,3,28000
+131,S131,Quiz,Greenfield University,50,Yes,Seminar Hall,2,15000
+132,S132,Music,Riverdale Institute,150,No,Open Air Stage,3,28000
+133,S133,Gaming,Silver Oak Institute,500,No,Gaming Arena,2,22000
+134,S134,Music,Silver Oak Institute,150,Yes,Open Air Stage,3,28000
+135,S135,Quiz,Greenfield University,250,No,Seminar Hall,2,15000
+136,S136,Quiz,Horizon College,250,No,Seminar Hall,2,15000
+137,S137,Gaming,Sunrise College,0,No,Gaming Arena,2,22000
+138,S138,Coding,Horizon College,350,No,Computer Lab 1,1,30000
+139,S139,Coding,Greenfield University,250,Yes,Computer Lab 1,1,30000
+140,S140,Music,Silver Oak Institute,100,Yes,Open Air Stage,3,28000
+141,S141,Dance,Horizon College,400,No,Main Auditorium,1,25000
+142,S142,Music,Silver Oak Institute,50,Yes,Open Air Stage,3,28000
+143,S143,Gaming,Sunrise College,500,Yes,Gaming Arena,2,22000
+144,S144,Gaming,Silver Oak Institute,350,Yes,Gaming Arena,2,22000
+145,S145,Gaming,Silver Oak Institute,450,No,Gaming Arena,2,22000
+146,S146,Gaming,Riverdale Institute,100,No,Gaming Arena,2,22000
+147,S147,Gaming,Riverdale Institute,200,No,Gaming Arena,2,22000
+148,S148,Quiz,Pioneer University,250,Yes,Seminar Hall,2,15000
+149,S149,Coding,Riverdale Institute,450,No,Computer Lab 1,1,30000
+150,S150,Gaming,Silver Oak Institute,250,No,Gaming Arena,2,22000
+151,S151,Dance,Greenfield University,150,Yes,Main Auditorium,1,25000
+152,S152,Dance,Silver Oak Institute,100,No,Main Auditorium,1,25000
+153,S153,Dance,Greenfield University,150,No,Main Auditorium,1,25000
+154,S154,Dance,Greenfield University,0,Yes,Main Auditorium,1,25000
+155,S155,Quiz,Riverdale Institute,150,Yes,Seminar Hall,2,15000
+156,S156,Dance,Horizon College,0,Yes,Main Auditorium,1,25000
+157,S157,Gaming,Sunrise College,0,No,Gaming Arena,2,22000
+158,S158,Music,Riverdale Institute,450,No,Open Air Stage,3,28000
+159,S159,Dance,Riverdale Institute,250,No,Main Auditorium,1,25000
+160,S160,Quiz,Horizon College,200,Yes,Seminar Hall,2,15000
+161,S161,Quiz,Sunrise College,500,Yes,Seminar Hall,2,15000
+162,S162,Dance,Silver Oak Institute,150,No,Main Auditorium,1,25000
+163,S163,Music,Pioneer University,500,No,Open Air Stage,3,28000
+164,S164,Dance,Pioneer University,100,Yes,Main Auditorium,1,25000
+165,S165,Quiz,Silver Oak Institute,0,Yes,Seminar Hall,2,15000
+166,S166,Coding,Riverdale Institute,250,Yes,Computer Lab 1,1,30000
+167,S167,Gaming,Sunrise College,50,Yes,Gaming Arena,2,22000
+168,S168,Quiz,Riverdale Institute,350,No,Seminar Hall,2,15000
+169,S169,Dance,Greenfield University,450,Yes,Main Auditorium,1,25000
+170,S170,Gaming,Riverdale Institute,200,No,Gaming Arena,2,22000
+171,S171,Dance,Riverdale Institute,300,No,Main Auditorium,1,25000
+172,S172,Dance,Silver Oak Institute,450,No,Main Auditorium,1,25000
+173,S173,Coding,Silver Oak Institute,50,Yes,Computer Lab 1,1,30000
+174,S174,Gaming,Silver Oak Institute,350,Yes,Gaming Arena,2,22000
+175,S175,Gaming,Pioneer University,50,Yes,Gaming Arena,2,22000
+176,S176,Coding,Greenfield University,150,Yes,Computer Lab 1,1,30000
+177,S177,Quiz,Silver Oak Institute,0,No,Seminar Hall,2,15000
+178,S178,Dance,Sunrise College,200,Yes,Main Auditorium,1,25000
+179,S179,Music,Pioneer University,400,Yes,Open Air Stage,3,28000
+180,S180,Dance,Horizon College,0,No,Main Auditorium,1,25000
+181,S181,Dance,Sunrise College,400,Yes,Main Auditorium,1,25000
+182,S182,Quiz,Sunrise College,500,No,Seminar Hall,2,15000
+183,S183,Dance,Silver Oak Institute,350,No,Main Auditorium,1,25000
+184,S184,Coding,Horizon College,250,No,Computer Lab 1,1,30000
+185,S185,Coding,Horizon College,300,No,Computer Lab 1,1,30000
+186,S186,Gaming,Pioneer University,100,No,Gaming Arena,2,22000
+187,S187,Music,Horizon College,0,No,Open Air Stage,3,28000
+188,S188,Dance,Greenfield University,200,No,Main Auditorium,1,25000
+189,S189,Dance,Silver Oak Institute,50,No,Main Auditorium,1,25000
+190,S190,Quiz,Horizon College,200,Yes,Seminar Hall,2,15000
+191,S191,Coding,Pioneer University,350,Yes,Computer Lab 1,1,30000
+192,S192,Music,Greenfield University,500,Yes,Open Air Stage,3,28000
+193,S193,Gaming,Riverdale Institute,400,Yes,Gaming Arena,2,22000
+194,S194,Coding,Riverdale Institute,50,No,Computer Lab 1,1,30000
+195,S195,Gaming,Greenfield University,100,Yes,Gaming Arena,2,22000
+196,S196,Quiz,Pioneer University,100,No,Seminar Hall,2,15000
+197,S197,Quiz,Greenfield University,0,Yes,Seminar Hall,2,15000
+198,S198,Dance,Silver Oak Institute,350,Yes,Main Auditorium,1,25000
+199,S199,Music,Silver Oak Institute,250,Yes,Open Air Stage,3,28000
+200,S200,Gaming,Riverdale Institute,350,No,Gaming Arena,2,22000
+201,S201,Coding,Horizon College,500,Yes,Computer Lab 1,1,30000
+202,S202,Quiz,Pioneer University,400,No,Seminar Hall,2,15000
+203,S203,Dance,Riverdale Institute,200,No,Main Auditorium,1,25000
+204,S204,Dance,Horizon College,100,Yes,Main Auditorium,1,25000
+205,S205,Gaming,Horizon College,200,Yes,Gaming Arena,2,22000
+206,S206,Quiz,Silver Oak Institute,200,Yes,Seminar Hall,2,15000
+207,S207,Music,Sunrise College,200,No,Open Air Stage,3,28000
+208,S208,Quiz,Sunrise College,100,Yes,Seminar Hall,2,15000
+209,S209,Gaming,Greenfield University,500,No,Gaming Arena,2,22000
+210,S210,Gaming,Silver Oak Institute,450,No,Gaming Arena,2,22000
+211,S211,Quiz,Horizon College,150,Yes,Seminar Hall,2,15000
+212,S212,Gaming,Pioneer University,400,Yes,Gaming Arena,2,22000
+213,S213,Quiz,Sunrise College,450,No,Seminar Hall,2,15000
+214,S214,Coding,Horizon College,400,No,Computer Lab 1,1,30000
+215,S215,Quiz,Sunrise College,50,No,Seminar Hall,2,15000
+216,S216,Quiz,Sunrise College,350,Yes,Seminar Hall,2,15000
+217,S217,Gaming,Sunrise College,350,No,Gaming Arena,2,22000
+218,S218,Gaming,Pioneer University,300,Yes,Gaming Arena,2,22000
+219,S219,Dance,Silver Oak Institute,350,No,Main Auditorium,1,25000
+220,S220,Dance,Pioneer University,100,No,Main Auditorium,1,25000
+221,S221,Coding,Riverdale Institute,250,Yes,Computer Lab 1,1,30000
+222,S222,Dance,Horizon College,0,No,Main Auditorium,1,25000
+223,S223,Quiz,Silver Oak Institute,300,Yes,Seminar Hall,2,15000
+224,S224,Gaming,Silver Oak Institute,0,Yes,Gaming Arena,2,22000
+225,S225,Dance,Silver Oak Institute,400,No,Main Auditorium,1,25000
+226,S226,Dance,Silver Oak Institute,0,Yes,Main Auditorium,1,25000
+227,S227,Coding,Pioneer University,0,Yes,Computer Lab 1,1,30000
+228,S228,Coding,Silver Oak Institute,300,No,Computer Lab 1,1,30000
+229,S229,Quiz,Greenfield University,50,Yes,Seminar Hall,2,15000
+230,S230,Gaming,Horizon College,200,Yes,Gaming Arena,2,22000
+231,S231,Coding,Silver Oak Institute,350,Yes,Computer Lab 1,1,30000
+232,S232,Dance,Horizon College,350,No,Main Auditorium,1,25000
+233,S233,Gaming,Greenfield University,100,Yes,Gaming Arena,2,22000
+234,S234,Gaming,Greenfield University,300,No,Gaming Arena,2,22000
+235,S235,Dance,Horizon College,100,No,Main Auditorium,1,25000
+236,S236,Coding,Sunrise College,250,Yes,Computer Lab 1,1,30000
+237,S237,Dance,Riverdale Institute,250,Yes,Main Auditorium,1,25000
+238,S238,Gaming,Sunrise College,100,Yes,Gaming Arena,2,22000
+239,S239,Music,Sunrise College,300,No,Open Air Stage,3,28000
+240,S240,Music,Pioneer University,100,Yes,Open Air Stage,3,28000
+241,S241,Quiz,Sunrise College,350,Yes,Seminar Hall,2,15000
+242,S242,Dance,Silver Oak Institute,450,Yes,Main Auditorium,1,25000
+243,S243,Dance,Pioneer University,150,Yes,Main Auditorium,1,25000
+244,S244,Quiz,Pioneer University,0,Yes,Seminar Hall,2,15000
+245,S245,Quiz,Greenfield University,150,No,Seminar Hall,2,15000
+246,S246,Quiz,Sunrise College,300,No,Seminar Hall,2,15000
+247,S247,Gaming,Greenfield University,500,Yes,Gaming Arena,2,22000
+248,S248,Dance,Horizon College,150,Yes,Main Auditorium,1,25000
+249,S249,Gaming,Riverdale Institute,250,Yes,Gaming Arena,2,22000
+250,S250,Quiz,Pioneer University,400,Yes,Seminar Hall,2,15000
+251,S251,Dance,Horizon College,0,No,Main Auditorium,1,25000
+252,S252,Gaming,Horizon College,200,Yes,Gaming Arena,2,22000
+253,S253,Gaming,Silver Oak Institute,500,No,Gaming Arena,2,22000
+254,S254,Quiz,Riverdale Institute,300,No,Seminar Hall,2,15000
+255,S255,Dance,Horizon College,0,Yes,Main Auditorium,1,25000
+256,S256,Quiz,Horizon College,150,No,Seminar Hall,2,15000
+257,S257,Dance,Riverdale Institute,250,No,Main Auditorium,1,25000
+258,S258,Music,Riverdale Institute,50,No,Open Air Stage,3,28000
+259,S259,Coding,Horizon College,450,No,Computer Lab 1,1,30000
+260,S260,Coding,Riverdale Institute,200,Yes,Computer Lab 1,1,30000
+261,S261,Coding,Horizon College,500,Yes,Computer Lab 1,1,30000
+262,S262,Quiz,Horizon College,450,No,Seminar Hall,2,15000
+263,S263,Music,Silver Oak Institute,0,Yes,Open Air Stage,3,28000
+264,S264,Dance,Sunrise College,250,Yes,Main Auditorium,1,25000
+265,S265,Gaming,Horizon College,250,Yes,Gaming Arena,2,22000
+266,S266,Dance,Greenfield University,150,Yes,Main Auditorium,1,25000
+267,S267,Gaming,Pioneer University,350,Yes,Gaming Arena,2,22000
+268,S268,Dance,Sunrise College,150,No,Main Auditorium,1,25000
+269,S269,Music,Sunrise College,350,Yes,Open Air Stage,3,28000
+270,S270,Gaming,Sunrise College,350,Yes,Gaming Arena,2,22000
+271,S271,Quiz,Silver Oak Institute,200,Yes,Seminar Hall,2,15000
+272,S272,Dance,Horizon College,150,Yes,Main Auditorium,1,25000
+273,S273,Dance,Silver Oak Institute,50,No,Main Auditorium,1,25000
+274,S274,Gaming,Horizon College,500,No,Gaming Arena,2,22000
+275,S275,Quiz,Silver Oak Institute,100,No,Seminar Hall,2,15000
+276,S276,Quiz,Silver Oak Institute,100,No,Seminar Hall,2,15000
+277,S277,Music,Pioneer University,150,Yes,Open Air Stage,3,28000
+278,S278,Quiz,Greenfield University,150,No,Seminar Hall,2,15000
+279,S279,Quiz,Silver Oak Institute,450,Yes,Seminar Hall,2,15000
+280,S280,Quiz,Pioneer University,500,Yes,Seminar Hall,2,15000
+281,S281,Coding,Riverdale Institute,500,Yes,Computer Lab 1,1,30000
+282,S282,Music,Greenfield University,200,Yes,Open Air Stage,3,28000
+283,S283,Dance,Silver Oak Institute,150,Yes,Main Auditorium,1,25000
+284,S284,Gaming,Sunrise College,500,No,Gaming Arena,2,22000
+285,S285,Dance,Riverdale Institute,450,No,Main Auditorium,1,25000
+286,S286,Music,Riverdale Institute,350,No,Open Air Stage,3,28000
+287,S287,Gaming,Pioneer University,250,No,Gaming Arena,2,22000
+288,S288,Music,Riverdale Institute,250,Yes,Open Air Stage,3,28000
+289,S289,Quiz,Greenfield University,350,No,Seminar Hall,2,15000
+290,S290,Gaming,Silver Oak Institute,300,Yes,Gaming Arena,2,22000
+291,S291,Quiz,Silver Oak Institute,450,No,Seminar Hall,2,15000
+292,S292,Dance,Sunrise College,500,Yes,Main Auditorium,1,25000
+293,S293,Dance,Pioneer University,450,Yes,Main Auditorium,1,25000
+294,S294,Gaming,Sunrise College,350,No,Gaming Arena,2,22000
+295,S295,Gaming,Riverdale Institute,50,Yes,Gaming Arena,2,22000
+296,S296,Music,Sunrise College,400,Yes,Open Air Stage,3,28000
+297,S297,Music,Greenfield University,0,No,Open Air Stage,3,28000
+298,S298,Quiz,Silver Oak Institute,350,Yes,Seminar Hall,2,15000
+299,S299,Gaming,Riverdale Institute,500,No,Gaming Arena,2,22000
+300,S300,Dance,Sunrise College,150,No,Main Auditorium,1,25000
+301,S301,Music,Pioneer University,150,No,Open Air Stage,3,28000
+302,S302,Music,Greenfield University,200,Yes,Open Air Stage,3,28000
+303,S303,Dance,Greenfield University,350,Yes,Main Auditorium,1,25000
+304,S304,Music,Sunrise College,200,Yes,Open Air Stage,3,28000
+305,S305,Quiz,Silver Oak Institute,350,No,Seminar Hall,2,15000
+306,S306,Gaming,Sunrise College,450,Yes,Gaming Arena,2,22000
+307,S307,Dance,Riverdale Institute,0,No,Main Auditorium,1,25000
+308,S308,Gaming,Sunrise College,450,No,Gaming Arena,2,22000
+309,S309,Music,Greenfield University,400,Yes,Open Air Stage,3,28000
+310,S310,Music,Sunrise College,250,No,Open Air Stage,3,28000
+311,S311,Dance,Silver Oak Institute,100,Yes,Main Auditorium,1,25000
+312,S312,Quiz,Pioneer University,350,Yes,Seminar Hall,2,15000
+313,S313,Coding,Horizon College,400,Yes,Computer Lab 1,1,30000
+314,S314,Dance,Sunrise College,250,Yes,Main Auditorium,1,25000
+315,S315,Coding,Silver Oak Institute,500,Yes,Computer Lab 1,1,30000
+316,S316,Coding,Silver Oak Institute,300,No,Computer Lab 1,1,30000
+317,S317,Quiz,Pioneer University,0,No,Seminar Hall,2,15000
+318,S318,Coding,Greenfield University,200,No,Computer Lab 1,1,30000
+319,S319,Coding,Silver Oak Institute,200,Yes,Computer Lab 1,1,30000
+320,S320,Quiz,Silver Oak Institute,450,Yes,Seminar Hall,2,15000
+321,S321,Coding,Silver Oak Institute,150,Yes,Computer Lab 1,1,30000
+322,S322,Coding,Silver Oak Institute,250,No,Computer Lab 1,1,30000
+323,S323,Coding,Riverdale Institute,300,Yes,Computer Lab 1,1,30000
+324,S324,Dance,Riverdale Institute,400,No,Main Auditorium,1,25000
+325,S325,Dance,Greenfield University,0,No,Main Auditorium,1,25000
+326,S326,Dance,Sunrise College,250,Yes,Main Auditorium,1,25000
+327,S327,Quiz,Silver Oak Institute,300,Yes,Seminar Hall,2,15000
+328,S328,Music,Pioneer University,100,No,Open Air Stage,3,28000
+329,S329,Coding,Sunrise College,350,Yes,Computer Lab 1,1,30000
+330,S330,Coding,Pioneer University,200,No,Computer Lab 1,1,30000
+331,S331,Quiz,Sunrise College,400,Yes,Seminar Hall,2,15000
+332,S332,Coding,Greenfield University,200,Yes,Computer Lab 1,1,30000
+333,S333,Dance,Silver Oak Institute,400,No,Main Auditorium,1,25000
+334,S334,Music,Silver Oak Institute,450,Yes,Open Air Stage,3,28000
+335,S335,Gaming,Horizon College,150,No,Gaming Arena,2,22000
+336,S336,Coding,Pioneer University,400,Yes,Computer Lab 1,1,30000
+337,S337,Dance,Sunrise College,200,No,Main Auditorium,1,25000
+338,S338,Gaming,Sunrise College,450,No,Gaming Arena,2,22000
+339,S339,Music,Riverdale Institute,400,Yes,Open Air Stage,3,28000
+340,S340,Gaming,Horizon College,100,No,Gaming Arena,2,22000
+341,S341,Dance,Riverdale Institute,150,Yes,Main Auditorium,1,25000
+342,S342,Gaming,Riverdale Institute,400,Yes,Gaming Arena,2,22000
+343,S343,Quiz,Riverdale Institute,450,Yes,Seminar Hall,2,15000
+344,S344,Gaming,Pioneer University,500,No,Gaming Arena,2,22000
+345,S345,Coding,Pioneer University,250,No,Computer Lab 1,1,30000
+346,S346,Coding,Greenfield University,50,Yes,Computer Lab 1,1,30000
+347,S347,Quiz,Greenfield University,300,Yes,Seminar Hall,2,15000
+348,S348,Dance,Riverdale Institute,50,No,Main Auditorium,1,25000
+349,S349,Coding,Horizon College,500,Yes,Computer Lab 1,1,30000
+350,S350,Music,Sunrise College,50,Yes,Open Air Stage,3,28000
+351,S351,Coding,Pioneer University,500,No,Computer Lab 1,1,30000
+352,S352,Coding,Horizon College,0,Yes,Computer Lab 1,1,30000
+353,S353,Dance,Silver Oak Institute,500,No,Main Auditorium,1,25000
+354,S354,Gaming,Pioneer University,500,Yes,Gaming Arena,2,22000
+355,S355,Coding,Pioneer University,500,No,Computer Lab 1,1,30000
+356,S356,Quiz,Greenfield University,100,Yes,Seminar Hall,2,15000
+357,S357,Gaming,Sunrise College,250,Yes,Gaming Arena,2,22000
+358,S358,Music,Sunrise College,350,No,Open Air Stage,3,28000
+359,S359,Dance,Silver Oak Institute,400,Yes,Main Auditorium,1,25000
+360,S360,Music,Silver Oak Institute,300,No,Open Air Stage,3,28000
+361,S361,Gaming,Pioneer University,150,Yes,Gaming Arena,2,22000
+362,S362,Gaming,Riverdale Institute,250,No,Gaming Arena,2,22000
+363,S363,Gaming,Greenfield University,200,No,Gaming Arena,2,22000
+364,S364,Music,Greenfield University,350,No,Open Air Stage,3,28000
+365,S365,Gaming,Pioneer University,0,No,Gaming Arena,2,22000
+366,S366,Music,Horizon College,0,Yes,Open Air Stage,3,28000
+367,S367,Gaming,Riverdale Institute,500,Yes,Gaming Arena,2,22000
+368,S368,Quiz,Pioneer University,250,No,Seminar Hall,2,15000
+369,S369,Gaming,Riverdale Institute,450,No,Gaming Arena,2,22000
+370,S370,Music,Riverdale Institute,50,No,Open Air Stage,3,28000
+371,S371,Coding,Riverdale Institute,200,Yes,Computer Lab 1,1,30000
+372,S372,Gaming,Pioneer University,0,Yes,Gaming Arena,2,22000
+373,S373,Coding,Greenfield University,300,Yes,Computer Lab 1,1,30000
+374,S374,Quiz,Greenfield University,0,Yes,Seminar Hall,2,15000
+375,S375,Dance,Riverdale Institute,150,No,Main Auditorium,1,25000
+376,S376,Quiz,Horizon College,400,No,Seminar Hall,2,15000
+377,S377,Gaming,Sunrise College,0,No,Gaming Arena,2,22000
+378,S378,Coding,Pioneer University,150,Yes,Computer Lab 1,1,30000
+379,S379,Coding,Sunrise College,250,Yes,Computer Lab 1,1,30000
+380,S380,Music,Horizon College,250,Yes,Open Air Stage,3,28000
+381,S381,Coding,Pioneer University,350,No,Computer Lab 1,1,30000
+382,S382,Music,Riverdale Institute,0,No,Open Air Stage,3,28000
+383,S383,Dance,Greenfield University,300,Yes,Main Auditorium,1,25000
+384,S384,Gaming,Sunrise College,0,No,Gaming Arena,2,22000
+385,S385,Music,Silver Oak Institute,300,Yes,Open Air Stage,3,28000
+386,S386,Dance,Silver Oak Institute,100,Yes,Main Auditorium,1,25000
+387,S387,Coding,Horizon College,500,No,Computer Lab 1,1,30000
+388,S388,Coding,Riverdale Institute,350,Yes,Computer Lab 1,1,30000
+389,S389,Dance,Sunrise College,100,No,Main Auditorium,1,25000
+390,S390,Coding,Riverdale Institute,0,Yes,Computer Lab 1,1,30000
+391,S391,Dance,Sunrise College,350,No,Main Auditorium,1,25000
+392,S392,Music,Horizon College,100,No,Open Air Stage,3,28000
+393,S393,Music,Horizon College,50,No,Open Air Stage,3,28000
+394,S394,Dance,Silver Oak Institute,0,Yes,Main Auditorium,1,25000
+395,S395,Music,Riverdale Institute,100,Yes,Open Air Stage,3,28000
+396,S396,Music,Pioneer University,50,No,Open Air Stage,3,28000
+397,S397,Music,Silver Oak Institute,50,No,Open Air Stage,3,28000
+398,S398,Quiz,Riverdale Institute,250,Yes,Seminar Hall,2,15000
+399,S399,Gaming,Silver Oak Institute,0,Yes,Gaming Arena,2,22000
+400,S400,Coding,Pioneer University,50,Yes,Computer Lab 1,1,30000
